@@ -30,7 +30,7 @@ My background combines production backend engineering, full-stack Web3 developme
 - Backend services and event-driven integrations supporting onboarding workflows.
 - Smart-contract updates, deployment verification, and operational delivery across environments.
 
-[Case study](https://alsaecas.dev/projects/isbe) · [Public onboarding design](https://github.com/alastria/isbe-gobernanza-onboarding) · [ISBE infrastructure overview](https://alastria.io/isbe-arranca-espana-ya-tiene-infraestructura-blockchain-operativa/)
+[Case study](https://alsaecas.dev/projects/isbe) · [ISBE official website](https://redisbe.com/en/) · [Technical documentation](https://docs.redisbe.com/documentation/en/)
 
 ## Selected work
 
